@@ -145,3 +145,8 @@ latest.git = "https://github.com/toml-f/toml-f.git"
 
 [vegetables]
 "latest" = {git="https://gitlab.com/everythingfunctional/vegetables"}
+
+
+[kilohinta]
+"1.0.0" = {git="https://github.com/kahvitarjous/kilohinta-fortran", tag="v1.0.0"}
+"latest" = {git="https://github.com/kahvitarjous/kilohinta-fortran"}
