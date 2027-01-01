@@ -42,7 +42,8 @@ def check_fpm_toml(contents):
                      "dev-dependencies"]
 
     # Optionally present, not copied to json
-    other_keys = ["test", "library", "build", "extra"]
+    other_keys = ["test", "library", "build", "extra",
+                  "categories", "keywords", "homepage", "install"]
 
     # Check for required keys
     for key in required_keys:
